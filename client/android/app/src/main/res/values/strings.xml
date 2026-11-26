@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مؤسسة النور الخيرية</string>
+    <string name="title_activity_main">مؤسسة النور الخيرية</string>
+    <string name="package_name">com.alnour.charity</string>
+    <string name="custom_url_scheme">com.alnour.charity</string>
+</resources>

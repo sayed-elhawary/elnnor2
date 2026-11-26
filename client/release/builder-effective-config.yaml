@@ -1,0 +1,32 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.alnour.charity
+productName: AlNourCharity
+copyright: Copyright © 2026 Al-Nour Charity
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+      - logo.png
+      - logo.ico
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: logo.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: مؤسسة النور الخيرية
+  uninstallDisplayName: مؤسسة النور الخيرية
+  installerIcon: logo.ico
+  uninstallerIcon: logo.ico
+  installerHeaderIcon: logo.ico
+  deleteAppDataOnUninstall: false
+electronVersion: 45.2.3

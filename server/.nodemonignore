@@ -1,0 +1,4 @@
+backups/*
+uploads/*
+node_modules/*
+*.log

@@ -1,0 +1,81 @@
+{
+  "name": "charity-client",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "نظام مؤسسة النور الخيرية — تطبيق سطح المكتب",
+  "author": "Al-Nour Charity",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "concurrently -k \"vite\" \"wait-on http://81.10.85.200:5173 && cross-env ELECTRON_URL=http://localhost:5173 electron .\"",
+    "electron:build": "npm run build && electron-builder --win",
+    "electron:build:portable": "npm run build && electron-builder --win portable",
+    "electron:start": "electron ."
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/cli": "^8.6.0",
+    "@capacitor/core": "^8.6.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "axios": "^1.7.2",
+    "html2pdf.js": "^0.9.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.25.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^45.1.0",
+    "electron-builder": "^25.1.8",
+    "png-to-ico": "^3.0.2",
+    "vite": "^5.3.4",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.alnour.charity",
+    "productName": "AlNourCharity",
+    "copyright": "Copyright © 2026 Al-Nour Charity",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "logo.png",
+      "logo.ico"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "logo.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "مؤسسة النور الخيرية",
+      "uninstallDisplayName": "مؤسسة النور الخيرية",
+      "installerIcon": "logo.ico",
+      "uninstallerIcon": "logo.ico",
+      "installerHeaderIcon": "logo.ico",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

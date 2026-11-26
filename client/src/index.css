@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* أخضر البراند */
+  --color-brand-green-50:  #ecfdf5;
+  --color-brand-green-100: #d1fae5;
+  --color-brand-green-500: #10b981;
+  --color-brand-green-600: #059669;
+  --color-brand-green-700: #047857;
+  --color-brand-green-800: #065f46;
+  --color-brand-green-900: #064e3b;
+
+  /* أصفر البراند */
+  --color-brand-yellow-300: #fde047;
+  --color-brand-yellow-400: #facc15;
+  --color-brand-yellow-500: #eab308;
+  --color-brand-yellow-600: #ca8a04;
+
+  --font-sans: "Tahoma", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}

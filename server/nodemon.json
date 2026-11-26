@@ -1,0 +1,19 @@
+{
+  "watch": ["."],
+  "ignore": [
+    "uploads/",
+    "backups/",
+    "node_modules/",
+    "*.log",
+    "*.tmp",
+    "*.jpg",
+    "*.jpeg",
+    "*.png",
+    "*.gif",
+    "*.webp",
+    "*.pdf",
+    "*.zip"
+  ],
+  "ext": "js,mjs,cjs,json",
+  "delay": "1000"
+}
